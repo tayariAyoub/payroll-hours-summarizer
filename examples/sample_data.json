@@ -1,0 +1,18 @@
+[
+  {
+    "employee_id": "E001",
+    "employee": "Anna Keller",
+    "regular_hours": 160,
+    "overtime_hours": 6,
+    "hourly_wage": 22,
+    "overtime_multiplier": 1.25
+  },
+  {
+    "employee_id": "E002",
+    "employee": "David Weber",
+    "regular_hours": 152,
+    "overtime_hours": 2,
+    "hourly_wage": 19.5,
+    "overtime_multiplier": 1.25
+  }
+]
